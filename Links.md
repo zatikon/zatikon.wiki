@@ -6,6 +6,9 @@
 [![Screenshot](https://www.chroniclogic.com/image/zatikon/zat_7_small.jpg)](https://www.chroniclogic.com/image/zatikon/zat_7.jpg)
 [![Screenshot](https://www.chroniclogic.com/image/zatikon/zat_8_small.jpg)](https://www.chroniclogic.com/image/zatikon/zat_8.jpg)
 
+Discord
+https://discord.gg/6w8PfkzjV9
+
 Home page
 https://www.chroniclogic.com/zatikon.htm
 
